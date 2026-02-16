@@ -1,0 +1,33 @@
+{
+  "name": "pdfjs-dist",
+  "version": "2.5.207",
+  "main": "build/pdf.js",
+  "description": "Generic build of Mozilla's PDF.js library. Cardan fork with struct-tree Lang/Alt support.",
+  "keywords": [
+    "Mozilla",
+    "pdf",
+    "pdf.js"
+  ],
+  "homepage": "http://mozilla.github.io/pdf.js/",
+  "bugs": "https://github.com/mozilla/pdf.js/issues",
+  "license": "Apache-2.0",
+  "browser": {
+    "fs": false,
+    "http": false,
+    "https": false,
+    "url": false,
+    "zlib": false
+  },
+  "format": "amd",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CardanTechnobility/pdfjs-dist"
+  },
+  "scripts": {
+    "build:worker": "webpack --config webpack.worker.config.js"
+  },
+  "devDependencies": {
+    "webpack": "^4.46.0",
+    "webpack-cli": "^3.3.12"
+  }
+}
